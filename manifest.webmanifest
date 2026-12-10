@@ -1,0 +1,17 @@
+{
+  "name": "SELECT — Памятки повара",
+  "short_name": "SELECT",
+  "description": "Памятки приготовления для поваров кафе Select (Перекрёсток): рецепты, таймеры-будильники, сроки годности, база сырья",
+  "lang": "ru",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f7efe9",
+  "theme_color": "#d69389",
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
