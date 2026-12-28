@@ -1,5 +1,5 @@
 /* SELECT Памятка повара — офлайн-кэш. Версию поднимать при каждом обновлении сайта. */
-const V = "select-pamyatka-v2.7";
+const V = "select-pamyatka-v2.9";
 const ASSETS = ["./", "./index.html", "./manifest.webmanifest", "./icons/icon-192.png", "./icons/icon-512.png", "./icons/icon-180.png", "./icons/maskable-512.png"];
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(V).then(c => c.addAll(ASSETS)).then(() => self.skipWaiting()));
